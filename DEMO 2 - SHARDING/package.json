@@ -1,0 +1,13 @@
+{
+  "name": "demo-2-sharding",
+  "version": "1.0.0",
+  "description": "En esta segunda demo implementamos Sharding, que es una técnica de particionado horizontal para escalar bases de datos.\nLo que hacemos es crear dos bases independientes, Shard A y Shard B, y distribuimos a los usuarios según su ID: los ID pares van al Shard A y los impares al Shard B.\nLuego construimos una pequeña API que recibe solicitudes como /usuarios/10 o /usuarios/11 y decide de forma automática a qué shard conectarse.\nEsto demuestra cómo un sistema divide la carga y reparte los datos en múltiples servidores, manteniendo las consultas rápidas y escalables.\nEn resumen, esta demo muestra cómo un backend puede enrutar datos entre varios shards para lograr escalabilidad horizontal.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mssql": "^9.1.1"
+  }
+}
